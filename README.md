@@ -44,7 +44,7 @@ This data warehouse aims to help companies:
 ##  Objectives and Requirements
 
 ✅ **Primary Goal:**  
-Design a **star schema** for a **Employee Data Warehouse**.
+Design a **snowflake schema** for a **Employee Data Warehouse**.
 
 ✅ **Requirements:**  
 ➥ Clearly illustrate relationships in the ERD.  
